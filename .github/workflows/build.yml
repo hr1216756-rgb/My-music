@@ -1,4 +1,4 @@
-.github/workflows/build.yml/name: Build mod
+name: Build mod
 on:
   push:
   workflow_dispatch:
@@ -21,3 +21,4 @@ jobs:
         with:
           name: lyriccraft-jar
           path: lyriccraft/build/libs/*.jar
+          
