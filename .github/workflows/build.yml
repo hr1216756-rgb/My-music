@@ -8,6 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: unzip -q lyriccraft-fabric-26.3.zip
+      - run: sed -i 's/Type.KEYSYM/Type.KEYBOARD/g' lyriccraft/src/main/java/dev/lyriccraft/LyricCraftClient.java
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -21,4 +22,3 @@ jobs:
         with:
           name: lyriccraft-jar
           path: lyriccraft/build/libs/*.jar
-          
